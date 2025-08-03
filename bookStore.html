@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Store</title>
+    <link rel="stylesheet" href="bookStore.css" />
+</head>
+<body>
+    <div class="container">
+        <div>
+            <input type="text" id="inpt-book" placeholder="Enter the Book Name" />
+        </div>
+        <div>
+            <input type="text" id="inpt-auther" placeholder="Enter the Author Name" />
+        </div>
+
+        <!-- Uncomment and fix this if you want a dropdown for read status
+        <div>
+            <label for="read-status">Read Status</label>
+            <select id="read-status">
+                <option value="read">Read</option>
+                <option value="not-read">Not Read</option>
+            </select>
+        </div>
+        -->
+
+        <div>
+            <button id="add-book" onclick="addBook()">Add Book</button>
+        </div>
+
+        <div>
+            <button id="open-bookStore" onclick="showBook()">Show All Books</button>
+        </div>
+
+        <div>
+            <output id="show">Book details</output>
+        </div>
+    </div>
+
+    <script src="bookStore.js"></script>
+</body>
+</html>
